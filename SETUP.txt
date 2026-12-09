@@ -1,0 +1,8 @@
+1. install node.js >> check node -v and check npm -v
+// npm installed automatically when nodejs installed
+
+2. Install VS Code
+ 
+3. Install TypeScript >> check tsc -v (typescript compiler: tsc)
+dependecy: npm install typescript --save-dev
+globally: npm install -g typescript

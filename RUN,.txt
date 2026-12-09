@@ -1,0 +1,16 @@
+A. RUN js file
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+1. Compile to js
+npx tsc app.ts 
+node app.js
+
+B. RUN js file automatically
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+npx tsc app.ts --watch
+
+
+C. RUN throught browser
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+1. create index.html
+2. insert <script src="app.js"></script>
+

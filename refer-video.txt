@@ -1,0 +1,11 @@
+https://www.youtube.com/watch?v=NxV6OTZRaVM&list=PLsjpRo2EZP1LwcaukAGmRlYsllX_0WLXF
+
+Complete TypeScript Development Handbook – Learning roadmap, interview questions, practical coding examples & learning resources.
+https://topmate.io/mohitdecodes/2434992
+
+Run online
+https://www.typescriptlang.org/
+
+
+See Sources
+https://github.com/mohitdjcet/fastAPI-Tutorial/tree/main
